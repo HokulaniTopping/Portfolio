@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Your Name - Portfolio</title>
+   <style>
+       * {
+           margin: 0;
+           padding: 0;
+           box-sizing: border-box;
+       }
+
+
+       body {
+           font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+           line-height: 1.6;
+           color: #333;
+           background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+           min-height: 100vh;
+       }
+
+
+       .container {
+           max-width: 1200px;
+           margin: 0 auto;
+           padding: 20px;
+       }
+
+
+       header {
+           text-align: center;
+           padding: 60px 20px;
+           color: white;
+           animation: fadeIn 1s ease-in;
+       }
+
+
+       header h1 {
+           font-size: 3.5em;
+           margin-bottom: 10px;
+           font-weight: 700;
+       }
+
+
+       header p {
+           font-size: 1.3em;
+           opacity: 0.95;
+       }
+
+
+       .card {
+           background: white;
+           border-radius: 15px;
+           padding: 40px;
+           margin: 30px 0;
+           box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+           animation: slideUp 0.6s ease-out;
+       }
+
+
+       .card h2 {
+           color: #667eea;
+           font-size: 2em;
+           margin-bottom: 20px;
+           border-bottom: 3px solid #667eea;
+           padding-bottom: 10px;
+       }
+
+
+       .about-content {
+           font-size: 1.1em;
+           line-height: 1.8;
+       }
+
+
+       .skills {
+           display: grid;
+           grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+           gap: 20px;
+           margin-top: 20px;
+       }
+
+
+       .skill-item {
+           background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+           color: white;
+           padding: 20px;
+           border-radius: 10px;
+           text-align: center;
+           transition: transform 0.3s ease;
+       }
+
+
+       .skill-item:hover {
+           transform: translateY(-5px);
+       }
+
+
+       .projects {
+           display: grid;
+           grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+           gap: 25px;
+           margin-top: 20px;
+       }
+
+
+       .project {
+           background: #f8f9fa;
+           padding: 25px;
+           border-radius: 10px;
+           border-left: 4px solid #667eea;
+           transition: all 0.3s ease;
+       }
+
+
+       .project:hover {
+           transform: translateX(5px);
+           box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+       }
+
+
+       .project h3 {
+           color: #764ba2;
+           margin-bottom: 10px;
+       }
+
+
+       .contact-links {
+           display: flex;
+           justify-content: center;
+           gap: 30px;
+           flex-wrap: wrap;
+           margin-top: 20px;
+       }
+
+
+       .contact-btn {
+           background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+           color: white;
+           padding: 15px 30px;
+           border-radius: 50px;
+           text-decoration: none;
+           font-weight: 600;
+           transition: all 0.3s ease;
+           display: inline-block;
+       }
+
+
+       .contact-btn:hover {
+           transform: scale(1.05);
+           box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+       }
+
+
+       @keyframes fadeIn {
+           from {
+               opacity: 0;
+           }
+           to {
+               opacity: 1;
+           }
+       }
+
+
+       @keyframes slideUp {
+           from {
+               opacity: 0;
+               transform: translateY(30px);
+           }
+           to {
+               opacity: 1;
+               transform: translateY(0);
+           }
+       }
+
+
+       footer {
+           text-align: center;
+           color: white;
+           padding: 40px 20px;
+           font-size: 0.9em;
+       }
+   </style>
+</head>
+<body>
+   <header>
+       <!-- <div style="margin-bottom: 30px;">
+           <img src="me.png" alt="Hōkūlani Topping" style="width: 200px; height: 200px; border-radius: 50%; object-fit: cover; border: 5px solid white; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+       </div> -->
+       <h1>Hōkūlani Topping</h1>
+       <p>Full-Stack Developer | Hawaiian Perspective | Creator</p>
+   </header>
+
+
+   <div class="container">
+
+
+       <div class="card">
+           <h2>About Me</h2>
+           <div class="about-content">
+               <p>Aloha! I'm Hōkūlani Topping, a passionate developer from Hawaiʻi who loves creating beautiful and functional applications that make a difference. I bring a unique Hawaiian perspective to my work, blending technology with cultural values of aloha and kuleana (responsibility).</p>
+               <p style="margin-top: 15px;">From building custom search engines to developing enterprise-level tracking systems, I focus on creating efficient, user-friendly applications that solve real-world problems while honoring my roots and connection to ʻāina (land) and kai (sea).</p>
+           </div>
+       </div>
+
+
+       <div class="card">
+           <h2>Skills</h2>
+           <div class="skills">
+               <div class="skill-item">
+                   <h3>Languages</h3>
+                   <p>Python, Java, JavaScript, TypeScript, SQL, HTML, CSS</p>
+               </div>
+               <div class="skill-item">
+                   <h3>Frameworks</h3>
+                   <p>RedwoodJS, Angular, Flask, Firebase, Prisma, Ionic, Next.js</p>
+               </div>
+               <div class="skill-item">
+                   <h3>Libraries</h3>
+                   <p>TensorFlow, Keras, scikit-learn, pandas, numpy</p>
+               </div>
+               <div class="skill-item">
+                   <h3>Tools</h3>
+                   <p>Figma, Git, Qiskit, Gemini API, Excel</p>
+               </div>
+           </div>
+       </div>
+
+
+       <div class="card">
+           <h2>Projects</h2>
+           <div class="projects">
+               <div class="project">
+                   <h3>Food+ Bill Tracker</h3>
+                   <p>Full-stack web app built with React, TypeScript, and PostgreSQL. Scrapes government legislation bills and displays them through a responsive interface with role-based access control. Used by an internship program to manage interns through an advisor-student framework.</p>
+                   <a href="https://bill-tracker.sandbox.purplemaia.org/" style="color: #667eea; text-decoration: none; font-weight: 600;">View Site →</a>
+               </div>
+               <div class="project">
+                   <h3>Makali'i Metrics</h3>
+                   <p>Soil testing interface for tracking and visualizing soil health test results. Built with RedwoodJS, Prisma, and TypeScript as a full-stack solution for environmental monitoring.</p>
+                   <a href="https://main--mellow-zuccutto-57d56b.netlify.app/" style="color: #667eea; text-decoration: none; font-weight: 600;">View Demo →</a>
+               </div>
+               <div class="project">
+                   <h3>Custom Search Engine</h3>
+                   <p>Built from scratch in Python using TF-IDF and cosine similarity for ranked retrieval. Features a web crawler with BeautifulSoup, URL filtering, and Flask-based frontend. Handles 2,000+ web pages efficiently.</p>
+                   <a href="https://github.com/HokulaniTopping/M1-inf141" style="color: #667eea; text-decoration: none; font-weight: 600;">View on GitHub →</a>
+               </div>
+               <div class="project">
+                   <h3>Gym Pal</h3>
+                   <p>Hackathon fitness web app generating custom workout routines based on user goals. Built with Angular, Firebase, Flask, and Gemini API. Features responsive UI designed with Ionic and Figma.</p>
+                   <a href="https://github.com/maddyfoletta/webJam" style="color: #667eea; text-decoration: none; font-weight: 600;">View on GitHub →</a>
+               </div>
+           </div>
+       </div>
+
+
+       <div class="card">
+           <h2>Community & Volunteer Work</h2>
+           <div class="projects">
+               <div class="project">
+                   <h3>Loʻi Kalo (Taro Patch)</h3>
+                   <p>In Hawaiian culture, Kalo (Taro) is deeply rooted in our traditions and identity. I have been farming Kalo my whole life and dedicate every weekend to giving back to the loʻi, honoring our connection to the land and preserving this important cultural practice.</p>
+               </div>
+               <div class="project">
+                   <h3>Nā Kama Kai</h3>
+                   <p>Volunteering to empower children by connecting keiki (kids) to the kai (sea) and ʻāina (land), nurturing a deeper sense of aloha and kuleana (responsibility) for the natural environment and themselves.</p>
+               </div>
+           </div>
+       </div>
+
+
+       <div class="card">
+           <h2>Get In Touch</h2>
+           <div class="contact-links">
+               <a href="mailto:hokulanitopping@gmail.com" class="contact-btn">Email Me</a>
+               <a href="https://github.com/HokulaniTopping" class="contact-btn">GitHub</a>
+               <a href="https://www.linkedin.com/in/hokulani-topping/" class="contact-btn">LinkedIn</a>
+           </div>
+       </div>
+   </div>
+
+
+  
+
+
+   <footer>
+       <p>Hōkūlani Topping. Built with aloha.</p>
+   </footer>
+</body>
+</html>
+
